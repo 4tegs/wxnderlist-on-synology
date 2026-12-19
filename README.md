@@ -1,4 +1,3 @@
-@ -0,0 +1,245 @@
 # Self-host Wxnderlist on Synology
 Dated: 19 Dec 2026
 
@@ -237,9 +236,9 @@ Keep in mind that your installation & data should be backed up regulary. Hyperba
 
 Here is an example of how to use the Synology Task Manager to run scripts.
 
-<p><img src="./images/task_manager01.jpg" alt="Pineboards HatDrive! Ai" style="width:80%"/></p>
-<p><img src="./images/task_manager02.jpg" alt="Pineboards HatDrive! Ai" style="width:80%"/></p>
-<p><img src="./images/task_manager03.jpg" alt="Pineboards HatDrive! Ai" style="width:80%"/></p>
+<img width="1572" height="720" alt="task_manager01" src="https://github.com/user-attachments/assets/af1b9254-009c-42a7-8684-b5192498948d" />
+<img width="758" height="761" alt="task_manager02" src="https://github.com/user-attachments/assets/46fe3893-5027-4e08-850e-ad12c056bc29" />
+<img width="693" height="748" alt="task_manager03" src="https://github.com/user-attachments/assets/e350f05f-7dff-4777-86d5-152adf1c4c0c" />
 
 When you press OK, you must confirm to use the script as user root by entering your Synology's password.
 
